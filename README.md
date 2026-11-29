@@ -37,7 +37,7 @@ A 1970s-style newspaper written every morning by AI scouts, AI writers and an AI
 [![Download](assets/badge-download.svg)](https://github.com/mahatab/codexbar.Net/releases/latest)
 <img src="assets/platform-windows.svg" height="20" alt="Windows" title="Windows" />
 
-A native Windows tray app that shows how much of your Codex, Claude, Cursor, Gemini, Copilot, Grok and OpenRouter limits you have used, when each one resets, and whether you will run out first. Its outage hub also watches Azure, AWS, Google Cloud, Microsoft 365, Cloudflare and GitHub, and a Usage & Spend window prices your Codex and Claude Code usage by day, model and project. A partial C#/.NET port of [CodexBar](https://github.com/steipete/CodexBar), the macOS menu bar app by Peter Steinberger: 7 of its roughly 110 providers so far.
+A partial C#/.NET port of [CodexBar](https://github.com/steipete/CodexBar), the macOS menu bar app by Peter Steinberger: 7 of its roughly 110 providers so far. It is a native Windows tray app that shows how much of your Codex, Claude, Cursor, Gemini, Copilot, Grok and OpenRouter limits you have used, when each one resets, and whether you will run out first. Its outage hub also watches Azure, AWS, Google Cloud, Microsoft 365, Cloudflare and GitHub, and a Usage & Spend window prices your Codex and Claude Code usage by day, model and project.
 
 <a href="https://github.com/mahatab/codexbar.Net">
   <img src="assets/codexbar-slides.svg" alt="CodexBar.Net slideshow: provider cards in dark and light, the outage hub, the Usage and Spend window, settings and the tray meter" width="600" />
