@@ -18,13 +18,11 @@ Almost a decade of it on **Azure App Service**, the platform behind more than 2 
 <img src="assets/platform-macos.svg" height="20" alt="macOS" title="macOS" />
 <img src="assets/platform-windows.svg" height="20" alt="Windows" title="Windows" />
 
-Several AI models debate your question, and a master model delivers the final verdict. Follow up with any model by @mention. Works with 8 cloud providers and local models.
+Several AI models debate your question, and a master model delivers the final verdict. Follow up with any model by @mention. Works with 8 cloud providers and local models. [Watch the one-minute demo](https://synode-landing.web.app/videos/synode-demo-v3.mp4).
 
 <a href="https://synode-landing.web.app/videos/synode-demo-v3.mp4">
   <img src="assets/synode-demo.jpg" alt="Play the Synode demo video: setting up a council, the models disagreeing, and the master model's verdict" width="600" />
 </a>
-
-▶ [Watch the one-minute demo](https://synode-landing.web.app/videos/synode-demo-v3.mp4)
 
 ### <img src="https://themorningdispatch.net/icons/apple-touch-icon.png" width="32" align="top" alt="" /> [The Morning Dispatch](https://themorningdispatch.net) — a daily paper with no humans in the newsroom
 
