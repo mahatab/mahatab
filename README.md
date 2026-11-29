@@ -20,13 +20,11 @@ Almost a decade of it on **Azure App Service**, the platform behind more than 2 
 
 Several AI models debate your question, and a master model delivers the final verdict. Follow up with any model by @mention. Works with 8 cloud providers and local models.
 
-<p align="center">
-  <a href="https://synode-landing.web.app/videos/synode-demo-v3.mp4">
-    <img src="assets/synode-demo.jpg" alt="Play the Synode demo video: setting up a council, the models disagreeing, and the master model's verdict" width="600" />
-  </a>
-</p>
+<a href="https://synode-landing.web.app/videos/synode-demo-v3.mp4">
+  <img src="assets/synode-demo.jpg" alt="Play the Synode demo video: setting up a council, the models disagreeing, and the master model's verdict" width="600" />
+</a>
 
-<p align="center">▶ <a href="https://synode-landing.web.app/videos/synode-demo-v3.mp4">Watch the one-minute demo</a></p>
+▶ [Watch the one-minute demo](https://synode-landing.web.app/videos/synode-demo-v3.mp4)
 
 <br />
 
