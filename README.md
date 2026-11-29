@@ -24,7 +24,7 @@ Several AI models debate your question, and a master model delivers the final ve
   <img src="assets/synode-demo.jpg" alt="Play the Synode demo video: setting up a council, the models disagreeing, and the master model's verdict" width="600" />
 </a>
 
-▶ [Watch the one-minute demo](https://synode-landing.web.app/videos/synode-demo-v3.mp4): build a council, watch the models disagree, get one verdict.
+<p align="center">▶ <a href="https://synode-landing.web.app/videos/synode-demo-v3.mp4">Watch the one-minute demo</a></p>
 
 ### <img src="https://themorningdispatch.net/icons/apple-touch-icon.png" width="32" align="top" alt="" /> [The Morning Dispatch](https://themorningdispatch.net) — a daily paper with no humans in the newsroom
 
