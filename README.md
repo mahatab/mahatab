@@ -26,8 +26,6 @@ Several AI models debate your question, and a master model delivers the final ve
 
 ▶ [Watch the one-minute demo](https://synode-landing.web.app/videos/synode-demo-v3.mp4)
 
-<br />
-
 ### <img src="https://themorningdispatch.net/icons/apple-touch-icon.png" width="32" align="top" alt="" /> [The Morning Dispatch](https://themorningdispatch.net) — a daily paper with no humans in the newsroom
 
 A 1970s-style newspaper written every morning by AI scouts, AI writers and an AI editor in chief. Every mistake becomes a new rule in the editor's desk book, so the paper gets better each week. [Watch the newsroom](https://themorningdispatch.net/newsroom.html).
