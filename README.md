@@ -7,7 +7,7 @@
 Almost a decade of it on **Azure App Service**, the platform behind more than 2 million apps and sites and 60 billion requests a day.
 
 - **Senior TPM** — led Quality, Reliability, and Security programs across **Developer Division (CoreAI)**
-- **Senior Embedded Escalation Engineer, Azure App Service** — worked directly with the engineering team to bring down the cost of supporting the service, and built diagnostic tools that were adopted globally across App Service and later shipped in the Azure Portal. Also the final escalation point for the service's most complex incidents
+- **Senior Embedded Escalation Engineer, Azure App Service** — worked directly with the engineering team to bring down the cost of supporting the service, and built diagnostic tools that were adopted globally across App Service and later shipped in the Azure Portal
 - **Global escalation lead for Windows Media SDK** — the person who got the 3 AM call. Wrote debugging tools and prototype fixes that went into Windows builds, and turned customer incidents into hotfixes shipped through Windows updates
 
 ## What I am building
