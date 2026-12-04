@@ -87,7 +87,7 @@ Small helpers for anyone who moved from Windows to the Mac and kept the habits.
 - Started my career writing Telnet/SSH clients for Windows, PocketPC and Palm OS
 - My freeware **RemoveCIH Antivirus** was named one of the best utilities of the year by PC Utility Magazine UK, in 2002
 - Have debugged Windows user and kernel memory dumps at 2 AM more times than I can count
-- Coffee-powered
+- Coffee and tea powered
 
 ## Connect
 
