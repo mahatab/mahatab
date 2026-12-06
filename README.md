@@ -43,18 +43,18 @@ A partial C#/.NET port of [CodexBar](https://github.com/steipete/CodexBar), the 
   <img src="assets/codexbar-slides.svg" alt="CodexBar.Net slideshow: provider cards in dark and light, the outage hub, the Usage and Spend window, settings and the tray meter" width="600" />
 </a>
 
-### Windows power tools
-
-- <img src="https://raw.githubusercontent.com/mahatab/WhoHandlesIt/main/docs/images/icon.png" width="20" align="top" alt="" /> <a href="https://github.com/mahatab/WhoHandlesIt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahatab/WhoHandlesIt/main/docs/images/wordmark-dark.svg"><img src="https://raw.githubusercontent.com/mahatab/WhoHandlesIt/main/docs/images/wordmark-light.svg" height="20" align="top" alt="WhoHandlesIt" /></picture></a> — find what process is using your file, then free it. Right-click any file or folder, choose **What's using this?**, and see which apps have it open, with the safest way to let it go. Built on System Informer's Find Handles. [Watch the two-minute demo](https://mahatab.github.io/WhoHandlesIt/media/demo.mp4).
+### <img src="https://raw.githubusercontent.com/mahatab/WhoHandlesIt/main/docs/images/icon.png" width="32" align="top" alt="" /> <a href="https://github.com/mahatab/WhoHandlesIt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahatab/WhoHandlesIt/main/docs/images/wordmark-dark.svg"><img src="https://raw.githubusercontent.com/mahatab/WhoHandlesIt/main/docs/images/wordmark-light.svg" height="28" align="top" alt="WhoHandlesIt" /></picture></a> — find what process is using your file, then free it
 
 [![Download](assets/badge-download.svg)](https://github.com/mahatab/WhoHandlesIt/releases/latest)
 <img src="assets/platform-windows.svg" height="20" alt="Windows" title="Windows" />
+
+Right-click any file or folder, choose **What's using this?**, and see which apps have it open, with the safest way to let it go. Built on System Informer's Find Handles. [Watch the two-minute demo](https://mahatab.github.io/WhoHandlesIt/media/demo.mp4).
 
 <a href="https://mahatab.github.io/WhoHandlesIt/media/demo.mp4">
   <img src="assets/whohandlesit-demo.jpg" alt="Play the WhoHandlesIt demo video: right-click a folder to see the apps using it, close one handle in the full window, then free the rest from the pop-up" width="600" />
 </a>
 
-#### Rebuilt for the Mac &nbsp;<img src="https://cdn.simpleicons.org/apple/8b949e" height="14" alt="macOS" title="macOS" />
+### Windows power tools, rebuilt for the Mac &nbsp;<img src="https://cdn.simpleicons.org/apple/8b949e" height="14" alt="macOS" title="macOS" />
 
 After two decades on Windows, I missed a few things on macOS. So I built them.
 
