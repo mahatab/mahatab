@@ -45,8 +45,6 @@ A partial C#/.NET port of [CodexBar](https://github.com/steipete/CodexBar), the 
 
 ### Windows power tools
 
-Two decades of debugging Windows, turned into tools.
-
 - <img src="https://raw.githubusercontent.com/mahatab/WhoHandlesIt/main/docs/images/icon.png" width="20" align="top" alt="" /> <a href="https://github.com/mahatab/WhoHandlesIt"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mahatab/WhoHandlesIt/main/docs/images/wordmark-dark.svg"><img src="https://raw.githubusercontent.com/mahatab/WhoHandlesIt/main/docs/images/wordmark-light.svg" height="20" align="top" alt="WhoHandlesIt" /></picture></a> — find what process is using your file, then free it. Right-click any file or folder, choose **What's using this?**, and see which apps have it open, with the safest way to let it go. Built on System Informer's Find Handles. &nbsp;<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/windows11/windows11-original.svg" height="14" alt="Windows" title="Windows" />
 
 [![Download](assets/badge-download.svg)](https://github.com/mahatab/WhoHandlesIt/releases/latest)
